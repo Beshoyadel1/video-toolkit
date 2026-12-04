@@ -1,0 +1,11 @@
+# generated media and scratch files
+out/
+demo/sample/
+demo/out/
+*.log
+.DS_Store
+
+# node
+node_modules/
+remotion/node_modules/
+remotion/out/
