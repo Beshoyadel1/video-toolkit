@@ -14,6 +14,9 @@ broken file.
 ## ١. التثبيت / Install
 
 ```bash
+git clone https://github.com/Beshoyadel1/video-toolkit.git
+cd video-toolkit
+chmod +x setup.sh scripts/*.sh demo/*.sh   # الملفات اللي جاية من جيت هاب مش executable
 ./setup.sh                 # يثبت كل حاجة: ffmpeg، Node، خطوط عربية، Remotion
 ./setup.sh --with-captions # + الترجمة التلقائية من الكلام (بينزّل موديل مرة واحدة)
 ./setup.sh --check         # يتأكد إن كل حاجة موجودة، من غير ما يثبت حاجة
